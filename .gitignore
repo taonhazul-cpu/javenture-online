@@ -1,0 +1,20 @@
+# Java / Maven
+backend-java/target/
+*.class
+*.jar
+
+# Godot 4
+client-app/.godot/
+client-app/export_presets.cfg
+
+# Python
+ai-pipeline/.venv/
+ai-pipeline/__pycache__/
+ai-pipeline/output/
+*.pyc
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
